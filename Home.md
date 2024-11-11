@@ -2,18 +2,25 @@
 
 ## Game Description
 
-**John Lemon Haunted Jaunt** is a third-person adventure game where the player must navigate through a spooky, abandoned mansion. The objective is to escape the mansion while avoiding being captured by the ghosts and gargoyles.
+**John Lemon Haunted Jaunt** is a third-person adventure game built on the foundation of the 3D John Lemon Haunted Jaunt tutorial from Unity Learn. This game takes you through a spooky mansion where you have to escape while avoiding  being capture by ghosts and gargoyles. We introduced a few additional features to enhance the gameplay experience.
 
-## Key Features
+## **Game Mechanics**
+
+### **Controls**
+- **Move Forward**: `W` or `Up Arrow`
+- **Move Backward**: `S` or `Down Arrow`
+- **Move Left**: `A` or `Left Arrow`
+- **Move Right**: `D` or `Right Arrow`
+
+## Key Added Features
 
 -**Simple Menu screen GMUI**: Introducing the title of the game and start button to play the game.
 -**Simple transition Scene animation**: Crossfade animation from game Menu to gameplay.
-- **Dialogue System**: Dialogue triggered by entering the zone. It provides the main goal to the player as to leave the mansion without being caught.
+-**Soundtrack**: added a soundtrack for the game.
+- **Dialogue System**: Dialogue triggered by entering the zone. It provides the main goal of the game to the players.
 - **Coin System and UI counter**: Collect the lemons around the mansion and record the number of lemons collected.
 -**Enemies movement**: Add rotation to gargoyles statues that once was stationary. 
 
-
-  
 ## Platform(s)
 
 - **Platform(s)**: PC (Windows)
