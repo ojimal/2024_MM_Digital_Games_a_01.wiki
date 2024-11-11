@@ -30,7 +30,6 @@
 - **Project Repository**: [John Lemon Haunted Jaunt GitHub Repository](https://github.com/ojimal/2024_MM_Digital_Games_a_01)
 - **Download**: [Link to Game Download] (e.g., itch.io, your website, etc.)
 
-## Screenshots
+## Video record
 
-![Screenshot 1](https://your-screenshot-link.com/screenshot1.jpg)
-![Screenshot 2](https://your-screenshot-link.com/screenshot2.jpg)
+- **Youtube link**
