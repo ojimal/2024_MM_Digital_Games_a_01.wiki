@@ -14,12 +14,12 @@
 
 ## Key Added Features
 
--**Simple Menu screen GMUI**: Introducing the title of the game and start button to play the game.
--**Simple transition Scene animation**: Crossfade animation from game Menu to gameplay.
--**Soundtrack**: added a soundtrack for the game.
+- **Simple Menu screen GMUI**: Introducing the title of the game and start button to play the game.
+- **Simple transition Scene animation**: Crossfade animation from game Menu to gameplay.
+- **Soundtrack**: added a soundtrack for the game.
 - **Dialogue System**: Dialogue triggered by entering the zone. It provides the main goal of the game to the players.
 - **Coin System and UI counter**: Collect the lemons around the mansion and record the number of lemons collected.
--**Enemies movement**: Add rotation to gargoyles statues that once was stationary. 
+- **Enemies movement**: Add rotation to gargoyles statues that once was stationary. 
 
 ## Platform(s)
 
